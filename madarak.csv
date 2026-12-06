@@ -1,7 +1,7 @@
 nev,tudomanyos_nev,elohely,taplalek,vedettseg,szarnyfesztav,testsuly
 Nagy fakopáncs,Dendrocopos major,Erdő,"Rovarok, magvak",Védett,36.5,85
 Búbos banka,Upupa epops,"Nyílt területek, erdőszélek","Rovarok, férgek",Védett,NA,125
-Kék vércse,Alcedo atthis,Vizek közelében,"Halak, rovarok",NA,42.5,NA
+Kék vércse,Alcedo atthis,Vizek közelében,"Halak, rovarok",Nem védett,42.5,NA
 Fekete gólya,NA,Vizes élőhelyek,"Halak, kétéltűek",Védett,210,3050
 Ökörszem,Sturnus vulgaris,NA,"Rovarok, gyümölcsök",Nem védett,37,85
 Üvegszárnyú pillangósfecske,Delichon urbicum,"Települések, épületek",Rovarok,Nem védett,29,NA
@@ -12,7 +12,7 @@ Barátposzáta,NA,"Erdők, parkok","Rovarok, bogyók",Nem védett,24,NA
 Fülesbagoly,Asio otus,NA,"Rovarok, kisebb emlősök",Védett,NA,275
 Cinkefélék (több faj),Parus spp,"Erdők, parkok","Rovarok, magvak",Többnyire nem védett,27.5,17
 Fakopáncsfélék (több faj),Dendrocopos spp,Erdők,"Rovarok, magvak",Többnyire védett,32.5,85
-Csóka,Garrulus glandarius,"Erdők, parkok","Magvak, rovarok",NA,36,150
+Csóka,Garrulus glandarius,"Erdők, parkok","Magvak, rovarok",Nem védett,36,150
 Fekete rigó,NA,"Erdők, parkok, kertek","Férgek, gyümölcsök",Nem védett,32.5,NA
 Vörösbegy,Erithacus rubecula,NA,NA,Nem védett,NA,19
 Széncinege,Parus caeruleus,"Erdők, parkok","Rovarok, magvak",Nem védett,20,10.5
