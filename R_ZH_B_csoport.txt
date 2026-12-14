@@ -1,0 +1,120 @@
+Instrukciók
+
+Feladat: A lentebb található feladatok kódjainak elküldése rövid indokkal, hogy miért az adott módon oldotta meg a feladatot.
+
+A indokot nem kell túlgondolni, a következő példával szemléltetem:
+           példa feladat: Hozz létre egy vektort, ami 2-től -10-ig csökkenő sorozatot tartalmaz.
+           példa megoldás: vektor <- seq(from = 2, to = -10)
+           példa indoklás: A feladat megoldásához a 3_R_vektorok_kesz.pdf következő feladatait vettem alapul. Ezekbe behelyettesítettem a 2 és -10 számokat:
+
+ "seq(to=-20)Magyarázat:1-től -20-ig csökkenő sorozatot készít; R automatikusan -1-es irányt választ."
+"22. seq(from=20,to=30) Magyarázat: 20-tól 30-ig készít sorozatot."
+
+
+Fájl neve legyen: Neptunkód
+Fájformátum: TXT/docx vagy bármilyen más szöveges formátum.
+Elküldés itt: https://www.dropbox.com/request/gtjql1j4ro5can3ckt0n
+Határidő: 2026.12.17 16:00
+
+Ha nincs R Studio a gépükön, de szeretnék a kódjukat lefuttatni, akkor ezzel az online compilerrel megtehetik:
+https://onecompiler.com/r
+
+Fontos, hogy az oldal tetején található Run gombbal le kell futtatniuk a kódot, csak akkor írja ki a jobb oldali output mezőben a kimenetet.
+
+Tehát a korábbi példa eredményét így tudják megnézni:
+vektor <- seq(from = 2, to = -10)
+vektor
+
+[Run] gomb
+
+Nyomatékosan kérem, hogy mesterséges intelligencia használata nélkül oldják meg a feladatokat. 
+Az értékelésnél az emberi jelleg sokkal többet számít, mint a tökéletesség.
+------------------------------------------
+Feladatok
+
+1. VEKTOR LÉTREHOZÁSA (2 pont)
+
+Készíts v1 néven egy vektort, amely 15-től 95-ig tartalmazza a páratlan számokat!
+
+2. MŰVELET VEKTORON (3 pont)
+
+Hozz létre egy v2 nevű vektort, amely az 1 és 120 közötti, 6-tal osztható számok köbgyökét tartalmazza!
+
+3. MÁTRIX LÉTREHOZÁSA (2 pont)
+
+Hozz létre egy 3 × 3-as mátrixot, amely a következőképpen néz ki:
+
+3  0  4
+5  1  8
+2  6  9
+
+4. ADATTÁBLÁK: MADARAK (14 pont)
+
+Használd a mellékelt madarak.csv fájlt!
+
+a) (2 pont) Olvasd be a fájlt madarak néven! A szeparátor vessző (,).
+
+b) (2 pont) Hány 200 g alatti védett madár szerepel a táblázatban?
+
+c) (4 pont) Számítsd ki a védett madarak átlagos testsúlyát! A hiányzó adatokat hagyd ki!
+
+d) (6 pont) Add meg az 50 és 500 g közötti nem védett madarak átlagos testsúlyát! Az 50 g és az 500 g is tartozzon bele az intervallumba. A hiányzó értékeket hagyd ki!
+
+5. (7 pont)
+
+Írj eletkor nevű függvényt, amely egy életkort kap bemenetként, és az életkor alapján kiírja a megfelelő szöveget:
+
+- 0-tól 6 év alatt: „Óvodáskorú”
+- 6-tól 14 év alatt: „Gyermek”
+- 14-től 18 év alatt: „Fiatalkorú”
+- 18-tól 65 év alatt: „Felnőtt”
+- 65-től 120 évig: „Időskorú”
+
+Ha a bemenet 0-nál kisebb vagy 120-nál nagyobb, a függvény írja ki: „Hibás életkor”. 
+Példák:
+
+eletkor(4)    # „Óvodáskorú”
+eletkor(14)   # „Fiatalkorú”
+eletkor(35)   # „Felnőtt”
+eletkor(125)  # „Hibás életkor”
+
+6. (10 pont)
+
+Írj Haromszoros nevű függvényt, amely egy vektor belső elemei közül kiválasztja azokat, amelyek egyenlők az őket megelőző elem háromszorosával és az őket követő elem háromszorosával is.
+
+Az első és az utolsó elemet nem kell vizsgálni. A függvény a kiválasztott elemeket vektorként adja vissza!
+
+Példa:
+
+vektor <- c(2, 6, 2, 4, 12, 4, 1)
+Haromszoros(vektor)
+# [1]  6 12
+
+7. (12 pont)
+
+Írj Sorozat nevű függvényt, amely egy pozitív egész számból kiindulva a következő szabály szerint képez sorozatot:
+
+- Ha az aktuális szám osztható 4-gyel, oszd el 4-gyel.
+- Ha nem osztható 4-gyel és nagyobb 5-nél, vonj ki belőle 3-mat.
+- A folyamat addig tartson, amíg a szám el nem éri az 1-et.
+
+A függvény a teljes sorozatot vektorként adja vissza, a kezdőértéket és az 1-et is beleértve.
+
+Ha a bemenet nem pozitív vagy nem egész szám, a függvény írja ki: „A bemenet nem megfelelő!”
+
+Példák:
+
+Sorozat(16)
+# [1] 16  4  1
+
+Sorozat(19)
+# [1] 19 16  4  1
+
+Sorozat(31)
+# [1] 31 28  7  4  1
+
+Sorozat(-3)
+# "A bemenet nem megfelelő!"
+
+Sorozat(2.5)
+# "A bemenet nem megfelelő!"
